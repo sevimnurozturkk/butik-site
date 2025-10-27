@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sevim Boutique</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">Sevim Boutique</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Yeni Koleksiyon</h1>
+        <p>Modern ve şık tasarımlar sizi bekliyor!</p>
+        <a href="#products" class="btn">Ürünleri Gör</a>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2>Ürünler</h2>
+        <div class="filter">
+            <button data-filter="all" class="active">Tümü</button>
+            <button data-filter="dress">Elbiseler</button>
+            <button data-filter="bag">Çantalar</button>
+            <button data-filter="accessory">Aksesuarlar</button>
+        </div>
+        <div class="product-grid">
+            <div class="product-card" data-category="dress">
+                <img src="images/dress1.jpg" alt="Elbise 1">
+                <h3>Şık Elbise</h3>
+                <p>₺250</p>
+            </div>
+
+            <div class="product-card" data-category="bag">
+                <img src="images/bag1.jpg" alt="Çanta 1">
+                <h3>Derin Çanta</h3>
+                <p>₺150</p>
+            </div>
+
+            <div class="product-card" data-category="accessory">
+                <img src="images/necklace1.jpg" alt="Kolye 1">
+                <h3>Gümüş Kolye</h3>
+                <p>₺80</p>
+            </div>
+
+            <!-- Daha fazla ürün ekleyebilirsin -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>Hakkımızda</h2>
+        <p>Küçük ama şık butik, modern tasarımlarla sizler için hazırlandı.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>İletişim</h2>
+        <form>
+            <input type="text" placeholder="İsminiz" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Mesajınız" required></textarea>
+            <button type="submit">Gönder</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Sevim Boutique</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
